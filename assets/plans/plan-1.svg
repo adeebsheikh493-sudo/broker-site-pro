@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 552 766" font-family="Inter,Arial,sans-serif">
+<rect width="552" height="766" fill="#fdfbf7"/>
+<text x="24" y="26" font-size="11" font-weight="700" letter-spacing="2" fill="#0f3d3e">3 BHK VILLA</text>
+<text x="528" y="26" font-size="8" letter-spacing="1" fill="#8a8478" text-anchor="end">DEMO PLAN · NOT TO SCALE</text>
+<rect x="24" y="44" width="280" height="224" fill="#f4efe6" stroke="#1f2a2a" stroke-width="1.2"/>
+<text x="164.0" y="155.0" font-size="8" font-weight="600" letter-spacing="1.2" fill="#1f2a2a" text-anchor="middle">LIVING</text>
+<text x="164.0" y="167.0" font-size="7" fill="#6b665c" text-anchor="middle">20' × 16'</text>
+<rect x="304" y="44" width="224" height="168" fill="#f4efe6" stroke="#1f2a2a" stroke-width="1.2"/>
+<text x="416.0" y="127.0" font-size="8" font-weight="600" letter-spacing="1.2" fill="#1f2a2a" text-anchor="middle">KITCHEN</text>
+<text x="416.0" y="139.0" font-size="7" fill="#6b665c" text-anchor="middle">16' × 12'</text>
+<rect x="304" y="212" width="224" height="56" fill="#f4efe6" stroke="#1f2a2a" stroke-width="1.2"/>
+<text x="416.0" y="239.0" font-size="8" font-weight="600" letter-spacing="1.2" fill="#1f2a2a" text-anchor="middle">UTILITY</text>
+<text x="416.0" y="251.0" font-size="7" fill="#6b665c" text-anchor="middle">16' × 4'</text>
+<rect x="24" y="268" width="280" height="112" fill="#f4efe6" stroke="#1f2a2a" stroke-width="1.2"/>
+<text x="164.0" y="323.0" font-size="8" font-weight="600" letter-spacing="1.2" fill="#1f2a2a" text-anchor="middle">DINING</text>
+<text x="164.0" y="335.0" font-size="7" fill="#6b665c" text-anchor="middle">20' × 8'</text>
+<rect x="304" y="268" width="224" height="112" fill="#f4efe6" stroke="#1f2a2a" stroke-width="1.2"/>
+<text x="416.0" y="323.0" font-size="8" font-weight="600" letter-spacing="1.2" fill="#1f2a2a" text-anchor="middle">FOYER</text>
+<text x="416.0" y="335.0" font-size="7" fill="#6b665c" text-anchor="middle">16' × 8'</text>
+<rect x="24" y="380" width="196" height="280" fill="#f4efe6" stroke="#1f2a2a" stroke-width="1.2"/>
+<text x="122.0" y="519.0" font-size="8" font-weight="600" letter-spacing="1.2" fill="#1f2a2a" text-anchor="middle">BED 1</text>
+<text x="122.0" y="531.0" font-size="7" fill="#6b665c" text-anchor="middle">14' × 20'</text>
+<rect x="220" y="380" width="168" height="168" fill="#f4efe6" stroke="#1f2a2a" stroke-width="1.2"/>
+<text x="304.0" y="463.0" font-size="8" font-weight="600" letter-spacing="1.2" fill="#1f2a2a" text-anchor="middle">BED 2</text>
+<text x="304.0" y="475.0" font-size="7" fill="#6b665c" text-anchor="middle">12' × 12'</text>
+<rect x="220" y="548" width="168" height="112" fill="#f4efe6" stroke="#1f2a2a" stroke-width="1.2"/>
+<text x="304.0" y="603.0" font-size="8" font-weight="600" letter-spacing="1.2" fill="#1f2a2a" text-anchor="middle">BATH</text>
+<text x="304.0" y="615.0" font-size="7" fill="#6b665c" text-anchor="middle">12' × 8'</text>
+<rect x="388" y="380" width="140" height="196" fill="#f4efe6" stroke="#1f2a2a" stroke-width="1.2"/>
+<text x="458.0" y="477.0" font-size="8" font-weight="600" letter-spacing="1.2" fill="#1f2a2a" text-anchor="middle">BED 3</text>
+<text x="458.0" y="489.0" font-size="7" fill="#6b665c" text-anchor="middle">10' × 14'</text>
+<rect x="388" y="576" width="140" height="84" fill="#f4efe6" stroke="#1f2a2a" stroke-width="1.2"/>
+<text x="458.0" y="617.0" font-size="8" font-weight="600" letter-spacing="1.2" fill="#1f2a2a" text-anchor="middle">BATH</text>
+<text x="458.0" y="629.0" font-size="7" fill="#6b665c" text-anchor="middle">10' × 6'</text>
+<rect x="24" y="660" width="196" height="70" fill="#e8efe9" stroke="#1f2a2a" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="122.0" y="694.0" font-size="8" font-weight="600" letter-spacing="1.2" fill="#1f2a2a" text-anchor="middle">BALCONY</text>
+<text x="122.0" y="706.0" font-size="7" fill="#6b665c" text-anchor="middle">14' × 5'</text>
+<path d="M512 752 l6 -16 l6 16 l-6 -4z" fill="#0f3d3e"/><text x="518" y="734" font-size="8" fill="#0f3d3e" text-anchor="middle">N</text>
+</svg>
